@@ -9,8 +9,8 @@
    "branch": "본점(가로수길)",
    "region": "서울",
    "address": "서울 강남구 도산대로17길 10 지하1층",
-   "lat": null,
-   "lng": null,
+   "lat": 37.51938,
+   "lng": 127.02492,
    "type": "상설매장",
    "period": null,
    "notes": "매일 13시 판매 시작, 그 전에 현장 대기 등록. 대기 2~3시간 보도",
@@ -224,8 +224,8 @@
    "branch": "본점(동대문 중앙아시아거리)",
    "region": "서울",
    "address": "서울 중구 을지로42길 7",
-   "lat": null,
-   "lng": null,
+   "lat": 37.56698,
+   "lng": 127.00685,
    "type": "상설매장",
    "period": null,
    "notes": "크림과 베리잼을 넣은 머랭롤. 개점 전 대기, 이른 오후 품절 잦음",
@@ -250,8 +250,8 @@
    "branch": "본점",
    "region": "서울",
    "address": "서울 마포구 연남로3길 13 1층 102호",
-   "lat": null,
-   "lng": null,
+   "lat": 37.56114,
+   "lng": 126.92179,
    "type": "상설매장",
    "period": null,
    "notes": "머랭 디저트 전문점. 고구마 크림치즈·블루베리·라즈베리 맛",
@@ -272,8 +272,8 @@
    "branch": "",
    "region": "서울",
    "address": "서울 마포구 희우정로 47",
-   "lat": null,
-   "lng": null,
+   "lat": 37.55097,
+   "lng": 126.90614,
    "type": "상설매장",
    "period": null,
    "notes": "글루텐프리. 피스타치오 라즈베리 롤 파블로바",
@@ -290,8 +290,8 @@
    "branch": "",
    "region": "서울",
    "address": "서울 관악구 봉천로 465 3층",
-   "lat": null,
-   "lng": null,
+   "lat": 37.48251,
+   "lng": 126.95158,
    "type": "상설매장",
    "period": null,
    "notes": "작은 크기, 비교적 저렴. 요거트 크림에 생무화과",
@@ -299,6 +299,35 @@
     {
      "url": "https://www.marieclairekorea.com/?p=576392",
      "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "cu-nationwide",
+   "name": "CU 편의점",
+   "branch": "전국 매장 (피스타치오·라즈베리요거트 머랭롤)",
+   "region": "전국",
+   "address": "주소 확인 필요",
+   "lat": null,
+   "lng": null,
+   "type": "편의점",
+   "period": {
+    "start": "2026-12-17",
+    "end": null
+   },
+   "notes": "각 4,900원. 12/17 피스타치오부터 순차 출시, 매장별 입고 다름",
+   "sources": [
+    {
+     "url": "https://www.coxnews.co.kr/news/articleView.html?idxno=7335",
+     "date": "2026-12-13"
+    },
+    {
+     "url": "https://www.mt.co.kr/living/2026/12/13/2026121309410013288",
+     "date": "2026-12-13"
+    },
+    {
+     "url": "https://www.news1.kr/industry/distribution/6384949",
+     "date": "2026-12-13"
     }
    ]
   }
