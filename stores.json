@@ -1,0 +1,393 @@
+{
+ "updated": "2026-12-13",
+ "dessert": "머랭롤",
+ "adsEnabled": false,
+ "stores": [
+  {
+   "id": "saddlerhaus-sinsa",
+   "name": "새들러하우스",
+   "branch": "본점(가로수길)",
+   "region": "서울",
+   "address": "서울 강남구 도산대로17길 10 지하1층",
+   "lat": null,
+   "lng": null,
+   "type": "상설매장",
+   "period": null,
+   "notes": "매일 13시 판매 시작, 그 전에 현장 대기 등록. 대기 2~3시간 보도",
+   "sources": [
+    {
+     "url": "https://www.harpersbazaar.co.kr/article/1914186",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://www.marieclairekorea.com/?p=576392",
+     "date": "2026-11-24"
+    },
+    {
+     "url": "https://www.wikitree.co.kr/articles/1177950",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "saddlerhaus-shinsegae-gangnam-popup",
+   "name": "새들러하우스",
+   "branch": "신세계백화점 강남점 팝업(지하1층 스위트파크)",
+   "region": "서울",
+   "address": "서울 서초구 신반포로 176 신세계백화점 강남점 지하1층 스위트파크",
+   "lat": 37.5045,
+   "lng": 127.0049,
+   "type": "팝업",
+   "period": {
+    "start": "2026-12-04",
+    "end": "2026-12-19"
+   },
+   "notes": "오픈 2시간 만에 1차 300개 완판, 14시 2차 판매. 12/19 종료",
+   "sources": [
+    {
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450045",
+     "date": "2026-12-06"
+    },
+    {
+     "url": "https://www.munhwatoday.co.kr/news/article.html?no=179409",
+     "date": "2026-12-06"
+    },
+    {
+     "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367107",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "saddlerhaus-cheongnyangni-popup",
+   "name": "새들러하우스",
+   "branch": "청량리역 팝업",
+   "region": "서울",
+   "address": "주소 확인 필요",
+   "lat": null,
+   "lng": null,
+   "type": "팝업",
+   "period": {
+    "start": "2026-12-04",
+    "end": null
+   },
+   "notes": "12/4부터 운영. 역 안 정확한 위치는 확인 중",
+   "sources": [
+    {
+     "url": "https://www.harpersbazaar.co.kr/article/1914186",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "hearts-bakery-shinsegae-gangnam",
+   "name": "하츠 베이커리",
+   "branch": "신세계백화점 강남점 스위트파크",
+   "region": "서울",
+   "address": "서울 서초구 신반포로 176 신세계백화점 강남점 지하1층 스위트파크",
+   "lat": 37.5045,
+   "lng": 127.0049,
+   "type": "백화점",
+   "period": null,
+   "notes": "스위트파크에서 상시 판매. 한 조각 1만~1만3천원대",
+   "sources": [
+    {
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450045",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "france-louvre-baguette-shinsegae-gangnam",
+   "name": "프랑스루브르바게트",
+   "branch": "신세계백화점 강남점 스위트파크",
+   "region": "서울",
+   "address": "서울 서초구 신반포로 176 신세계백화점 강남점 지하1층 스위트파크",
+   "lat": 37.5045,
+   "lng": 127.0049,
+   "type": "백화점",
+   "period": null,
+   "notes": "스위트파크에서 상시 판매",
+   "sources": [
+    {
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450045",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "chefjo-shinsegae-gangnam",
+   "name": "쉐프조",
+   "branch": "신세계백화점 강남점 스위트파크",
+   "region": "서울",
+   "address": "서울 서초구 신반포로 176 신세계백화점 강남점 지하1층 스위트파크",
+   "lat": 37.5045,
+   "lng": 127.0049,
+   "type": "백화점",
+   "period": null,
+   "notes": "스위트파크에서 상시 판매",
+   "sources": [
+    {
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450045",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "gori-shinsegae-gangnam",
+   "name": "고리",
+   "branch": "신세계백화점 강남점 스위트파크",
+   "region": "서울",
+   "address": "서울 서초구 신반포로 176 신세계백화점 강남점 지하1층 스위트파크",
+   "lat": 37.5045,
+   "lng": 127.0049,
+   "type": "백화점",
+   "period": null,
+   "notes": "스위트파크에서 상시 판매",
+   "sources": [
+    {
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450045",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "themellowhouse-lotte-jamsil-xmas-market",
+   "name": "더멜로우하우스",
+   "branch": "롯데백화점 잠실 롯데타운 크리스마스 마켓",
+   "region": "서울",
+   "address": "주소 확인 필요",
+   "lat": null,
+   "lng": null,
+   "type": "팝업",
+   "period": {
+    "start": "2026-11",
+    "end": null
+   },
+   "notes": "'생딸기 파블로바 롤케이크' 판매. 마켓 내 위치·종료일 확인 중",
+   "sources": [
+    {
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450045",
+     "date": "2026-12-06"
+    },
+    {
+     "url": "https://supple.kr/news/cmxblp5vwp944dgw0uu102xw5",
+     "date": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "id": "ava-hyundai-coex-popup",
+   "name": "아바(AVA)",
+   "branch": "현대백화점 무역센터점 팝업",
+   "region": "서울",
+   "address": "서울 강남구 테헤란로 517 현대백화점 무역센터점",
+   "lat": 37.5087,
+   "lng": 127.0597,
+   "type": "팝업",
+   "period": {
+    "start": "2026-12-18",
+    "end": "2027-01-03"
+   },
+   "notes": "성수동 인기 브랜드 팝업. 12/18 오픈 예정",
+   "sources": [
+    {
+     "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821245",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "shinsegae-centum-meringue-popup",
+   "name": "머랭롤 팝업(브랜드 미공개)",
+   "branch": "신세계백화점 센텀시티점",
+   "region": "부산",
+   "address": "부산 해운대구 센텀남대로 35 신세계백화점 센텀시티",
+   "lat": 35.169,
+   "lng": 129.1295,
+   "type": "팝업",
+   "period": {
+    "start": "2026-12-11",
+    "end": null
+   },
+   "notes": "12/11 시작. 브랜드·종료일 확인 중",
+   "sources": [
+    {
+     "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821245",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": "russia-cake-euljiro",
+   "name": "러시아케익",
+   "branch": "본점(동대문 중앙아시아거리)",
+   "region": "서울",
+   "address": "서울 중구 을지로42길 7",
+   "lat": null,
+   "lng": null,
+   "type": "상설매장",
+   "period": null,
+   "notes": "크림과 베리잼을 넣은 머랭롤. 개점 전 대기, 이른 오후 품절 잦음",
+   "sources": [
+    {
+     "url": "https://www.harpersbazaar.co.kr/article/1914186",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://www.wikitree.co.kr/articles/1177950",
+     "date": "2026-11-26"
+    },
+    {
+     "url": "https://www.hankyung.com/article/202611209884H",
+     "date": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "id": "ondwi-yeonnam",
+   "name": "온뒤",
+   "branch": "본점",
+   "region": "서울",
+   "address": "서울 마포구 연남로3길 13 1층 102호",
+   "lat": null,
+   "lng": null,
+   "type": "상설매장",
+   "period": null,
+   "notes": "머랭 디저트 전문점. 고구마 크림치즈·블루베리·라즈베리 맛",
+   "sources": [
+    {
+     "url": "https://www.harpersbazaar.co.kr/article/1914186",
+     "date": "2026-12-02"
+    },
+    {
+     "url": "https://www.marieclairekorea.com/?p=576392",
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "mercineco-mapo",
+   "name": "메르시네코",
+   "branch": "",
+   "region": "서울",
+   "address": "서울 마포구 희우정로 47",
+   "lat": null,
+   "lng": null,
+   "type": "상설매장",
+   "period": null,
+   "notes": "글루텐프리. 피스타치오 라즈베리 롤 파블로바",
+   "sources": [
+    {
+     "url": "https://www.marieclairekorea.com/?p=576392",
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "eiin-gwanak",
+   "name": "이인",
+   "branch": "",
+   "region": "서울",
+   "address": "서울 관악구 봉천로 465 3층",
+   "lat": null,
+   "lng": null,
+   "type": "상설매장",
+   "period": null,
+   "notes": "작은 크기, 비교적 저렴. 요거트 크림에 생무화과",
+   "sources": [
+    {
+     "url": "https://www.marieclairekorea.com/?p=576392",
+     "date": "2026-11-24"
+    }
+   ]
+  }
+ ],
+ "franchise_news": [
+  {
+   "brand": "CU",
+   "status": "출시",
+   "date": "2026-12-17",
+   "product": "피스타치오 머랭롤, 라즈베리요거트 머랭롤 (각 4,900원)",
+   "notes": "편의점 업계 최초. 12/13 발표, 12/17 피스타치오 머랭롤부터 12월 말까지 순차 출시",
+   "sources": [
+    {
+     "url": "https://www.news1.kr/industry/distribution/6384949",
+     "date": "2026-12-13"
+    },
+    {
+     "url": "https://www.mt.co.kr/living/2026/12/13/2026121309410013288",
+     "date": "2026-12-13"
+    },
+    {
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1453362",
+     "date": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "brand": "GS25",
+   "status": "테스트",
+   "date": "",
+   "product": "",
+   "notes": "12/6 기준 시제품 테스트 단계, '이른 시일 내 출시' 계획. 12/8 보도에서는 출시 예정이나 일정과 상품 정보는 비공개",
+   "sources": [
+    {
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450045",
+     "date": "2026-12-06"
+    },
+    {
+     "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821245",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "brand": "이마트24",
+   "status": "검토",
+   "date": "",
+   "product": "",
+   "notes": "출시 검토 중. 12/8 보도에서는 내년(2027) 출시 가능성",
+   "sources": [
+    {
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450045",
+     "date": "2026-12-06"
+    },
+    {
+     "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821245",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "brand": "세븐일레븐",
+   "status": "검토",
+   "date": "2027-01",
+   "product": "다쿠아즈생딸기샌드(머랭롤 아님, 기출시) / 머랭 디저트 추가 출시 검토",
+   "notes": "다쿠아즈생딸기샌드는 11/23 앱 예약판매, 한정 1,000개가 이틀 만에 매진, 12/3부터 점포 입고. 머랭 활용 디저트는 2027년 1월 목표로 검토(12/8 오늘경제는 '1월 출시'로 보도)",
+   "sources": [
+    {
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450045",
+     "date": "2026-12-06"
+    },
+    {
+     "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821245",
+     "date": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "brand": "컬리",
+   "status": "검토",
+   "date": "",
+   "product": "",
+   "notes": "출시 검토 중, 구체 일정 없음. SSG닷컴은 계획 없음(시장 추이 보고 검토 가능)",
+   "sources": [
+    {
+     "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821245",
+     "date": "2026-12-08"
+    }
+   ]
+  }
+ ]
+}
