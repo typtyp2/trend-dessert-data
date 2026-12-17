@@ -4,11 +4,32 @@
  "adsEnabled": false,
  "stores": [
   {
-   "id": "sungsimdang-ddalgisiru",
+   "id": "sungsimdang-boutique-main",
    "name": "성심당",
-   "branch": "딸기시루 막내·딸기시루(2.3kg)",
+   "branch": "케익부띠끄 본점 · 딸기시루 막내·2.3kg",
    "region": "대전",
-   "address": "주소 확인 필요",
+   "address": "대전 중구 대종로480번길 15",
+   "lat": 36.32773,
+   "lng": 127.42729,
+   "type": "베이커리",
+   "period": {
+    "start": "2026-12-21",
+    "end": null
+   },
+   "notes": "예약 없이 현장 판매. 막내 12/21, 2.3kg 12/23부터(2.3kg은 본점만). 대기 길어요",
+   "sources": [
+    {
+     "url": "https://www.mt.co.kr/article/2026120410474142221",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "sungsimdang-boutique-lotte",
+   "name": "성심당",
+   "branch": "케익부띠끄 롯데백화점 대전점 · 딸기시루 막내",
+   "region": "대전",
+   "address": "대전 서구 계룡로 598 롯데백화점 대전점",
    "lat": null,
    "lng": null,
    "type": "베이커리",
@@ -16,7 +37,28 @@
     "start": "2026-12-21",
     "end": null
    },
-   "notes": "가격 미발표. 막내 12/21, 2.3kg 12/23 판매 시작. 현장 구매, 작년 수시간 대기",
+   "notes": "예약 없이 현장 판매. 막내 12/21부터. 2.3kg은 판매하지 않아요",
+   "sources": [
+    {
+     "url": "https://www.mt.co.kr/article/2026120410474142221",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "sungsimdang-boutique-dcc",
+   "name": "성심당",
+   "branch": "케익부띠끄 DCC점 · 딸기시루 막내",
+   "region": "대전",
+   "address": "대전 유성구 엑스포로 107 대전컨벤션센터",
+   "lat": 36.37499,
+   "lng": 127.39178,
+   "type": "베이커리",
+   "period": {
+    "start": "2026-12-21",
+    "end": null
+   },
+   "notes": "예약 없이 현장 판매. 막내 12/21부터. 2.3kg은 판매하지 않아요",
    "sources": [
     {
      "url": "https://www.mt.co.kr/article/2026120410474142221",
@@ -35,9 +77,9 @@
    "type": "베이커리",
    "period": {
     "start": "2026-11-11",
-    "end": "2026-12-25"
+    "end": "2026-12-19"
    },
-   "notes": "베리밤 4.2만원. 12/19까지 앱 예약(파바앱 최대30%), 12/21~25 매장 수령",
+   "notes": "베리밤 4.2만원. 12/19까지 파바앱 예약(최대 30%), 12/21~25 매장 수령",
    "sources": [
     {
      "url": "https://www.insight.co.kr/news/581370",
@@ -68,7 +110,7 @@
    "type": "베이커리",
    "period": {
     "start": "",
-    "end": "2026-12-25"
+    "end": "2026-12-22"
    },
    "notes": "퀸 3.8만원. 12/22까지 앱 예약 최대30%, 12/18~25 선택 매장 수령",
    "sources": [
@@ -97,7 +139,7 @@
    "type": "카페",
    "period": {
     "start": "2026-11-19",
-    "end": "2026-12-31"
+    "end": "2026-12-20"
    },
    "notes": "크초생 4.2만·스초생 3.9만원. 12/20까지 투썸하트 앱 예약, 12/18~31 수령",
    "sources": [
@@ -118,7 +160,7 @@
   {
    "id": "starbucks-holiday",
    "name": "스타벅스",
-   "branch": "조선델리 위시 스노우맨·헬로키티 케이크 등 홀케이크",
+   "branch": "홀리데이 홀케이크",
    "region": "전국",
    "address": "주소 확인 필요",
    "lat": null,
@@ -128,7 +170,7 @@
     "start": "2026-11-01",
     "end": "2026-12-11"
    },
-   "notes": "예약 마감(12/11). 헬로키티 트리바움쿠헨 3.9만원. 사이렌오더 예약 12/11 마감, 12/19~27 수령",
+   "notes": "예약 마감(12/11). 예약한 케이크는 12/19~27 수령",
    "sources": [
     {
      "url": "https://m.seoul.co.kr/news/newsView.php?id=20261115500032",
@@ -183,10 +225,10 @@
    "lng": null,
    "type": "카페",
    "period": {
-    "start": "",
-    "end": null
+    "start": "2026-11-23",
+    "end": "2026-12-17"
    },
-   "notes": "가격 미공개. 12/17까지 해피오더 앱 예약 최대25%, 수령일 미공개",
+   "notes": "가격 미공개. 오늘(12/17)까지 해피오더 앱 예약 최대 25%",
    "sources": [
     {
      "url": "https://news.mtn.co.kr/article/2026112316110021824",
@@ -211,7 +253,7 @@
     "start": "2026-11-01",
     "end": "2026-11-30"
    },
-   "notes": "예약 마감(11/30). 베리 포레스트 생크림 3.7만원. 공식 앱 사전예약 15%(1차 11/30 마감)",
+   "notes": "예약 마감(11/30). 베리 포레스트 생크림 3.7만원",
    "sources": [
     {
      "url": "https://zdnet.co.kr/view/?no=20261120165250",
@@ -240,7 +282,7 @@
     "start": "2026-11-25",
     "end": null
    },
-   "notes": "가격 미공개. 한정수량, 할리스 앱 예약(11/25 오픈), 12/9부터 매장 수령",
+   "notes": "가격 미공개. 한정 수량이라 품절 시 조기 종료. 할리스 앱 예약, 12/9부터 매장 수령",
    "sources": [
     {
      "url": "https://www.koreadaily.com/article/20261125150054453",
@@ -270,28 +312,6 @@
    ]
   },
   {
-   "id": "pallazzo-xmas",
-   "name": "빨라쪼(해태제과)",
-   "branch": "산타 베어 브라우니·윈터 초콜라또",
-   "region": "전국",
-   "address": "주소 확인 필요",
-   "lat": null,
-   "lng": null,
-   "type": "아이스크림",
-   "period": null,
-   "notes": "판매 기간 매장 확인. 젤라또 케이크 2종. 가격·예약 일정 미공개, 매장 문의",
-   "sources": [
-    {
-     "url": "https://www.newsis.com/view/NISX20261211_0003906142",
-     "date": "2026-12-13"
-    },
-    {
-     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1452150",
-     "date": "2026-12-10"
-    }
-   ]
-  },
-  {
    "id": "shilla-seoul",
    "name": "서울신라호텔",
    "branch": "더 파이니스트 리저브·화이트 홀리데이·윈터 그레이스 등",
@@ -304,7 +324,7 @@
     "start": "2026-11-28",
     "end": null
    },
-   "notes": "17.5만~60만원. 공식 홈페이지 예약, 리저브는 하루 3개 한정",
+   "notes": "17.5만~60만원. 리저브는 하루 3개 한정",
    "sources": [
     {
      "url": "https://news.mtn.co.kr/article/2026112309335083865",
@@ -329,8 +349,11 @@
    "lat": 37.54753,
    "lng": 127.10351,
    "type": "호텔",
-   "period": null,
-   "notes": "예약제·판매 기간은 호텔 확인. 9.5만~55만원. 네이버 예약 할인은 12/4 종료, 수령일 미공개",
+   "period": {
+    "start": "2026-12-05",
+    "end": "2026-12-20"
+   },
+   "notes": "9.5만~55만원. 12/20까지 네이버 예약",
    "sources": [
     {
      "url": "https://www.segye.com/newsView/20261126504404",
@@ -343,24 +366,10 @@
     {
      "url": "https://news.bizwatch.co.kr/article/consumer/2026/12/09/0044",
      "date": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "id": "lotte-hotel-seoul",
-   "name": "롯데호텔",
-   "branch": "크리스마스 쥬얼",
-   "region": "서울",
-   "address": "서울특별시 중구 을지로 30",
-   "lat": 37.5654,
-   "lng": 126.9812,
-   "type": "호텔",
-   "period": null,
-   "notes": "예약제·판매 기간은 호텔 확인. 50만원, 50개 한정. 예약 방법·수령일 미공개, 호텔 문의",
-   "sources": [
+    },
     {
-     "url": "https://news.bizwatch.co.kr/article/consumer/2026/12/09/0044",
-     "date": "2026-12-09"
+     "url": "https://www.esquirekorea.co.kr/article/1913230",
+     "date": "2026-11-18"
     }
    ]
   },
@@ -373,8 +382,11 @@
    "lat": 37.5036,
    "lng": 127.0043,
    "type": "호텔",
-   "period": null,
-   "notes": "예약제·판매 기간은 호텔 확인. 최고가 45만원. 예약 방법·수령일 미공개, 호텔 문의",
+   "period": {
+    "start": "",
+    "end": "2026-12-22"
+   },
+   "notes": "테디 베어 크리스마스 45만원. 12/22까지 예약",
    "sources": [
     {
      "url": "https://www.inews24.com/view/2031256",
@@ -387,6 +399,10 @@
     {
      "url": "https://news.bizwatch.co.kr/article/consumer/2026/12/09/0044",
      "date": "2026-12-09"
+    },
+    {
+     "url": "https://www.esquirekorea.co.kr/article/1913230",
+     "date": "2026-11-18"
     }
    ]
   },
@@ -399,8 +415,11 @@
    "lat": 37.5697,
    "lng": 127.0092,
    "type": "호텔",
-   "period": null,
-   "notes": "예약제·판매 기간은 호텔 확인. 17.9만~40만원(40만원 50개 한정). 예약 방법 미공개",
+   "period": {
+    "start": "",
+    "end": "2026-12-23"
+   },
+   "notes": "12.9만~40만원(40만원 50개 한정). 12/23까지 예약",
    "sources": [
     {
      "url": "https://www.segye.com/newsView/20261126504404",
@@ -409,6 +428,10 @@
     {
      "url": "https://news.bizwatch.co.kr/article/consumer/2026/12/09/0044",
      "date": "2026-12-09"
+    },
+    {
+     "url": "https://www.esquirekorea.co.kr/article/1913230",
+     "date": "2026-11-18"
     }
    ]
   },
@@ -421,8 +444,11 @@
    "lat": 37.5089,
    "lng": 127.0607,
    "type": "호텔",
-   "period": null,
-   "notes": "예약제·판매 기간은 호텔 확인. 20만~40만원. 메리고라운드 50개, 산타 아이베어 하루 2개 한정",
+   "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-31"
+   },
+   "notes": "20만~40만원. 메리고라운드 50개, 산타 아이베어 하루 2개 한정",
    "sources": [
     {
      "url": "https://www.segye.com/newsView/20261126504404",
@@ -431,6 +457,10 @@
     {
      "url": "https://www.inews24.com/view/2031256",
      "date": "2026-11-28"
+    },
+    {
+     "url": "https://gqkorea.co.kr/2026/12/04/%ed%81%ac%eb%a6%ac%ec%8a%a4%eb%a7%88%ec%8a%a4-%ec%bc%80%ec%9d%b4%ed%81%ac-60%eb%a7%8c-%ec%9b%90-%ec%98%ac%ed%95%b4-%ea%b0%80%ec%9e%a5-%eb%b9%84%ec%8b%bc-%ed%98%b8%ed%85%94-%eb%94%94%ec%a0%80%ed%8a%b8/",
+     "date": "2026-12-04"
     }
    ]
   },
@@ -443,12 +473,19 @@
    "lat": 37.5716,
    "lng": 126.9752,
    "type": "호텔",
-   "period": null,
-   "notes": "예약제·판매 기간은 호텔 확인. 7.8만~15만원. 예약 방법·수령일 미공개, 호텔 문의",
+   "period": {
+    "start": "2026-11-20",
+    "end": "2027-01-05"
+   },
+   "notes": "7.8만~15만원. 1층 컨펙션스 바이 포시즌스, 전화 예약 02-6388-5500",
    "sources": [
     {
      "url": "https://www.segye.com/newsView/20261126504404",
      "date": "2026-11-26"
+    },
+    {
+     "url": "https://press.fourseasons.com/kr/seoul/hotel-news/2026/christmas-cake-collection",
+     "date": "2026-10-30"
     }
    ]
   },
@@ -471,24 +508,6 @@
      "url": "https://www.hankyung.com/article/202611261253i",
      "date": "2026-11-27"
     },
-    {
-     "url": "https://news.bizwatch.co.kr/article/consumer/2026/12/09/0044",
-     "date": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "id": "chosun-hotels",
-   "name": "조선호텔앤리조트",
-   "branch": "크리스마스 케이크 20여종",
-   "region": "서울",
-   "address": "주소 확인 필요",
-   "lat": null,
-   "lng": null,
-   "type": "호텔",
-   "period": null,
-   "notes": "예약제·판매 기간은 호텔 확인. 최고 35만원. 제품별 가격·예약 일정 미공개, 공식 채널 확인",
-   "sources": [
     {
      "url": "https://news.bizwatch.co.kr/article/consumer/2026/12/09/0044",
      "date": "2026-12-09"
@@ -531,7 +550,7 @@
    "type": "백화점",
    "period": {
     "start": "",
-    "end": null
+    "end": "2026-12-19"
    },
    "notes": "최고 11.8만원. 12/19까지 네이버 예약, 신세계 강남점 매장",
    "sources": [
@@ -555,7 +574,7 @@
    "lng": null,
    "type": "베이커리",
    "period": null,
-   "notes": "판매 기간 매장 확인. 1.7만~4만원대. 이마트 매장 베이커리·트레이더스 현장 구매",
+   "notes": "1.7만~4만원대(트레이더스 대용량 딸기 39,980원). 매장 현장 구매",
    "sources": [
     {
      "url": "https://www.hankyung.com/article/202611261253i",
@@ -626,33 +645,11 @@
     "start": "2026-12-17",
     "end": null
    },
-   "notes": "가격 미공개. 12/17부터 순차 출시, 매장 재고 확인",
+   "notes": "가격 미공개. 12/17부터 순차 출시, 매장마다 재고가 달라요",
    "sources": [
     {
      "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1453581",
      "date": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "id": "seveneleven-holiday",
-   "name": "세븐일레븐",
-   "branch": "헬로키티 하트 티라미수·롯데호텔 파스퇴르 밀크 케이크 등",
-   "region": "전국",
-   "address": "주소 확인 필요",
-   "lat": null,
-   "lng": null,
-   "type": "편의점",
-   "period": null,
-   "notes": "판매 기간 매장 확인. 소용량 1만원대. 판매·예약 일정 미공개, 매장 확인",
-   "sources": [
-    {
-     "url": "https://www.segye.com/newsView/20261128502009",
-     "date": "2026-11-28"
-    },
-    {
-     "url": "https://www.fnnews.com/news/202612131604226823",
-     "date": "2026-12-13"
     }
    ]
   }
@@ -662,7 +659,7 @@
    "brand": "팁 1",
    "status": "팁",
    "date": "",
-   "product": "주요 브랜드 케이크 정가는 3만~4만원대, 사전예약 시 최대 23% 저렴",
+   "product": "주요 브랜드 케이크 정가는 3만~4만원대, 사전예약하면 브랜드별로 10~30% 할인",
    "notes": "",
    "sources": [
     {
@@ -701,7 +698,7 @@
    "brand": "팁 4",
    "status": "팁",
    "date": "",
-   "product": "한정 수량 호텔·협업 케이크는 조기 품절(스타벅스 조선델리 노엘 트리 케이크 공개 당일 품절)",
+   "product": "한정 수량 호텔·협업 케이크는 공개 당일 품절되기도 해요. 원하는 케이크는 예약부터",
    "notes": "",
    "sources": [
     {
